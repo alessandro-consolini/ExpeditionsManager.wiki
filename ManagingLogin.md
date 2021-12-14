@@ -1,5 +1,3 @@
-# ManagingLogin
-
 User can login as _Admin_ or _Customer_. <br>
 
 ## Admin
